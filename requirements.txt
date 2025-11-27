@@ -1,0 +1,5 @@
+httpx
+gradio
+python-dotenv
+elevenlabs
+groq
